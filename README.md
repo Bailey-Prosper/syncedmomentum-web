@@ -2,7 +2,7 @@
 
 Web application for fitness coaches to manage clients, review check-ins, assign programmes and meal plans.
 
-**Related Project:** [Synced Momentum iOS App](https://github.com/lawsonsenterprises/fitness-app-ios)
+**Related Project:** [Synced Momentum iOS App](https://github.com/Bailey-Prosper/syncedmomentum-ios)
 
 ## Tech Stack
 

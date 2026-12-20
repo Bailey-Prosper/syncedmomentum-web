@@ -3,7 +3,7 @@
 > Comprehensive technical reference for the Synced Momentum fitness coaching platform web application.
 
 **Last Updated:** January 2026
-**Related Project:** [Synced Momentum iOS App](https://github.com/lawsonsenterprises/fitness-app-ios)
+**Related Project:** [Synced Momentum iOS App](https://github.com/Bailey-Prosper/syncedmomentum-ios)
 
 ---
 
